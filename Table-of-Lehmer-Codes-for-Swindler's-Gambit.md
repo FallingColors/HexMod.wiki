@@ -1,5 +1,7 @@
 # Table of Lehmer Codes
 
+The stack is written left-to-right, bottom-to-top. (So `cba` has `c` at the bottom, `b` in the middle, and `a` at the top.)
+
 <table>
 <tr><th>Code</th><th>Permutation</th></tr>
 <tr><th colspan="2">Permuting <code>a</code></th></tr>
