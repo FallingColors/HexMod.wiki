@@ -765,7 +765,7 @@ fn factorial(x: usize) -> usize {
 
 
 /** Fn to take a stack and a value and perform a shuffling of the last few elems */
-fn ixed_factorial<T: Clone+std::fmt::Debug>(mut value: usize, stack: &mut [T]) -> Result<(), String> {
+fn ixed_factorial<T: Clone>(mut value: usize, stack: &mut [T]) -> Result<(), String> {
     let mut strides: Vec<usize> = Factorial::new().take_while(|&x| x <= value).collect();
 
     // want only the last few elems of the stack
